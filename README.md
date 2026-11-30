@@ -1,7 +1,6 @@
-[![MasterHead](https://raw.githubusercontent.com/Basil-Gomaa/Basil-Gomaa/main/linkedIn%20-%20background-image.png)]()
 
 <h1 align="center">Hi 👋, I'm Basil</h1>
-<h3 align="center">A passionate React front-end developer</h3>
+<h3 align="center">A passionate developer</h3>
 <img align="right" width="400" src="https://images.playground.com/ed47e3bad70b4932bc7d9696bf6337ed.jpeg">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=basil-gomaa&label=Profile%20views&color=0e75b6&style=flat" alt="basil-gomaa" /> </p>
